@@ -1,0 +1,11 @@
+<resources >
+
+    <style name="Base.Theme.WealthFlow" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <item name="android:windowBackground">@drawable/light_background</item>
+
+    </style>
+
+
+    <style name="Theme.WealthFlow" parent="Base.Theme.WealthFlow" />
+</resources>

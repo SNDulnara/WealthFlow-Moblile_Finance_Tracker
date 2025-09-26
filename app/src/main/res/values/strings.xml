@@ -1,0 +1,110 @@
+<resources>
+    <string name="app_name">Wealth Flow</string>
+    <string name="app_logo">App Logo</string>
+    <string name="track_your">Track your spending, set budgets, and achieve financial goals.</string>
+    <string name="expense">Expense Tracking: Easily track your daily, weekly, and monthly expenses.</string>
+    <string name="take_img">Take img</string>
+    <string name="budget">Budget Management: Set budgets and stay within your limits with real-time alerts.</string>
+    <string name="take">Take Control of Your Finances</string>
+    <string name="category">Category-wise Spending Analysis: Understand where your money is going.</string>
+    <string name="next">Next</string>
+    <string name="discover">Discover how our app can help you achieve financial success.</string>
+    <string name="Simple">Simple and Intuitive: User-friendly design with quick access to all features.</string>
+    <string name="Track_Income">Track Income and Expenses: Keep tabs on your finances effortlessly.</string>
+    <string name="why">Why Choose Our App?</string>
+    <string name="get_ba">Get Budget Alerts: Receive notifications when you are close to your budget limits.</string>
+    <string name="signup">Sign Up</string>
+    <string-array name="transaction_categories">
+        <item>Food</item>
+        <item>Transport</item>
+        <item>Health</item>
+        <item>Salary</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="categories">
+        <item>Electricity</item>
+        <item>Loan</item>
+        <item>Rental</item>
+        <item>Groceries</item>
+        <item>Entertainment</item>
+        <item>Sanitary</item>
+        <item>Other</item>
+    </string-array>
+
+<string name="welcome">Welcome</string>
+    <string name="motto">&quot;The flow to your ultimate prosperity&quot;</string>
+    <string name="username">Username</string>
+    <string name="email">Email</string>
+    <string name="ent_email">Enter Email</string>
+    <string name="Password">Password</string>
+    <string name="ent_pass">Enter Password</string>
+    <string name="ent_user">Enter Username</string>
+    <string name="signin">Sign In</string>
+    <string name="Login">Login</string>
+    <string name="con_pass">Confirm Password</string>
+
+    <string name="usr_prof">User Profile</string>
+    <string name="total_budget"> Total Budget: Rs. 0.00</string>
+    <string name="income"> Total Income: Rs. 0.00</string>
+    <string name="total_expense"> Total Expenses: Rs. 0.00</string>
+    <string name="spendcat"> Spending by Category</string>
+    <string name="Recent_Transactions"> Recent Transactions</string>
+    <string name="recyc"> recyc</string>
+    <string name="Budget_Usage"> Budget Usage</string>
+    <string name="pg_bar"> Remaining: 100%</string>
+
+    <string name="Item_Name"> Item Name</string>
+    <string name="amt"> Amount (in LKR)</string>
+    <string name="Select_Date"> Select Date</string>
+    <string name="sv_tran"> Save Transaction</string>
+    <string name="ttl_amt">Total: Rs. 0.00</string>
+    <string name="list_ot"> List of transactions</string>
+    <string name="Export"> Export</string>
+    <string name="imports"> Import</string>
+
+    <string name="ttl_inc"> Total Income: LKR 0.00</string>
+    <string name="title_inc"> Title (e.g., Salary)</string>
+    <string name="Save">Save</string>
+
+    <string name="ent_amt">Enter amount</string>
+    <string name="Swap">Swap Currencies</string>
+    <string name="convert">Converted: Rs. 0.00</string>
+    <string name="zero">0</string>
+    <string name="his">History: </string>
+
+    <string name="sel">Select Your Currency</string>
+    <string name="sellist">Currency selection list</string>
+    <string name="Continue">Continue</string>
+
+
+    <string name="Electricity"> Electricity</string>
+    <string name="loan"> Loan Payment</string>
+    <string name="mobile"> Mobile Payment</string>
+    <string name="Grocery"> Grocery</string>
+    <string name="inpay">Insurance Payment</string>
+    <string name="scb"> Save and Calculate Budget</string>
+    <string name="Clear_Budget"> Clear Budget</string>
+    <string name="ttl_bud"> Total Budget</string>
+
+
+
+    <string name="prof"> User Profile</string>
+    <string name="Change"> Change</string>
+    <string name="Delete"> Delete</string>
+    <string name="usrname"> Username: </string>
+    <string name="eml">Email: </string>
+    <string name="enp"> Enter New Password (8 digits)</string>
+    <string name="Change_Password"> Change Password</string>
+    <string name="Logout"> Logout</string>
+
+
+
+
+
+
+
+
+
+
+</resources>

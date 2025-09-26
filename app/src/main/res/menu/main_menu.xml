@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:tools="http://schemas.android.com/tools"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+
+    <item android:id="@+id/menu_budget" android:title="Monthly Budget Setup"
+        tools:ignore="HardcodedText" />
+    <item android:id="@+id/menu_income" android:title="Income"
+        tools:ignore="HardcodedText" />
+    <item android:id="@+id/menu_transactions" android:title="Transaction Management"
+        tools:ignore="HardcodedText" />
+    <item android:id="@+id/menu_calculator" android:title="Calculator"
+        tools:ignore="HardcodedText" />
+
+
+</menu>

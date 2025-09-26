@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="@drawable/light_background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center">
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:padding="24dp"
+            android:background="@drawable/glass_card"
+            android:elevation="8dp"
+            android:layout_gravity="center">
+
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/prof"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:textColor="@color/colorAccentLight"
+                android:layout_marginBottom="24dp" />
+
+
+            <ImageView
+                android:id="@+id/profileImageView"
+                android:layout_width="140dp"
+                android:layout_height="140dp"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/circle_background"
+                android:padding="4dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/userr" />
+
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center">
+
+                <Button
+                    android:id="@+id/changePicButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:backgroundTint="@color/btn_clr"
+                    android:text="@string/Change"
+                    android:layout_marginEnd="8dp" />
+
+                <Button
+                    android:id="@+id/deletePicButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:backgroundTint="@color/btn_clr"
+                    android:text="@string/Delete" />
+            </LinearLayout>
+
+
+            <TextView
+                android:id="@+id/usernameTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/usrname"
+                android:textSize="22sp"
+                android:textColor="@color/colorAccentLight"
+                android:layout_marginTop="24dp" />
+
+
+            <TextView
+                android:id="@+id/emailTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/eml"
+                android:textSize="18sp"
+                android:textColor="@color/colorAccentLight"
+                android:layout_marginTop="8dp" />
+
+
+            <EditText
+                android:id="@+id/changePasswordEditText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/enp"
+                android:inputType="numberPassword"
+                android:layout_marginTop="24dp"
+                android:minHeight="48dp" />
+
+            <Button
+                android:id="@+id/changePasswordButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:backgroundTint="@color/btn_clr"
+                android:text="@string/Change_Password"
+                android:layout_marginTop="8dp" />
+
+
+            <Button
+                android:id="@+id/logoutButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/Logout"
+                android:layout_marginTop="32dp"
+                android:backgroundTint="@android:color/holo_red_light" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

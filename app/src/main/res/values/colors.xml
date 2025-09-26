@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="colorPrimary">#FFFFFF</color>
+    <color name="colorPrimaryDark">#121212</color>
+
+
+    <color name="colorAccentLight">#000000</color>
+    <color name="colorAccentDark">#FFFFFF</color>
+
+
+    <color name="btn_clr">#6ec007</color>
+
+
+    <color name="textPrimaryLight">#212121</color>
+    <color name="textPrimaryDark">#FFFFFF</color>
+    <color name="textSecondaryLight">#757575</color>
+    <color name="textSecondaryDark">#BDBDBD</color>
+    <color name="red">#FF0000</color>
+
+    <color name="chart_blue">#4A90E2</color>
+    <color name="chart_green">#50E3C2</color>
+    <color name="chart_orange">#F5A623</color>
+    <color name="chart_yellow">#F8E71C</color>
+    <color name="chart_purple">#9013FE</color>
+    <color name="chart_pink">#FF7EB3</color>
+    <color name="chart_gray">#9B9B9B</color>
+
+
+
+    <color name="dark_gray">#121212</color>
+</resources>
